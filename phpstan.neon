@@ -2,8 +2,8 @@
 parameters:
   level: 0
   scanDirectories:
-    - ../../../../core
-    - ../../
+    - ../../core
+    - .
   fileExtensions:
     - module
     - inc
